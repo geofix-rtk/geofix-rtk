@@ -5,8 +5,8 @@
   "notas": "Perfil fijo ROVER/BASE al encender (radio 38400, solo RTCM); nombres BaseF9P-/RoverF9P-; repone la radio si una app la cambia."
  },
  "F9PA": {
-  "ver": "3.3.0",
-  "url": "https://raw.githubusercontent.com/geofix-rtk/geofix-rtk/main/fw/GeoFix_F9PA_FW_v3.3.0.gfw",
-  "notas": "GeoFix F9PA solo NTRIP: sin radio ni microSD (sin avisos de radio). Base en modo Wi-Fi con servidor NTRIP propio (sube el RTCM al caster)."
+  "ver": "3.4.0",
+  "url": "https://raw.githubusercontent.com/geofix-rtk/geofix-rtk/main/fw/GeoFix_F9PA_FW_v3.4.0.gfw",
+  "notas": "GeoFix F9PA solo NTRIP (sin radio ni microSD). Base NTRIP por Wi-Fi configurada desde la app, con el Bluetooth encendido; arranca sola al encender."
  }
 }
