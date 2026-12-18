@@ -1,9 +1,9 @@
 {
- "code": 2060,
- "name": "2.06.00",
- "size": 8330599,
- "sha256": "502cba9026e01e8ed9c2cc5b07cdd60ad254fd214ba7cffa69cf5e9b656f43fe",
- "url": "https://github.com/geofix-rtk/geofix-rtk/releases/download/v2.06.00/GeoFixRTK-v2.06.00.apk",
- "notes": "Versión 2.06.00: EMLID Reach M2 con Comunicación, Base y Rover simplificados; base por radio (57600) o NTRIP con perfiles de caster; coordenadas del punto de la lista (UTM) o calculadas por el equipo; geoide del proyecto (h = cota + N); reglas de seguridad para que el rover no toque la base. Nueva marca GeoFix F9PA (solo Rover, Estático y PPK; firmware 3.5.0).",
- "sig": "3046022100f1909d2dcc8fb774a74fab91b7fe1d6f0969ec3b64e439703b79aba3d37b62ad02210082b04722c1426e919d545c8aead6feb39dca3b96c43006cb0f4e06e15c8dddc8"
+ "code": 2064,
+ "name": "2.06.04",
+ "size": 8335427,
+ "sha256": "61fb9348979071fef18d9b6d67f9670f5222967b19f95406ed8d80b320df50d3",
+ "url": "https://github.com/geofix-rtk/geofix-rtk/releases/download/v2.06.04/GeoFixRTK-v2.06.04.apk",
+ "notes": "Versión 2.06.04: EMLID Reach M2 · Base con lista desplegable de puntos, Encuesta en segundos que guarda el punto BASE, barra BASE con la coordenada que transmite, sin avisos al pasar al rover y sigue igual si se apaga; centro de fase de la antena editable (BT-T076 por defecto). GeoFix F9P/F9PA: Base y Rover con el mismo orden que el Reach. Altura de antena: Rover = bastón + carcasa + centro de fase (F9P/F9PA 0,1424 m · Surveyor 0,1524 m); Base = altura a la base de soporte de la antena + 0,0204 m.",
+ "sig": "30450220761fc1dbc9f24ef36c77fa3d065652b34d9b7ecf7ef4fc670307a391a26df7e7022100ba1d008f1c1f53da163452b235bab68379c424ddf1ef9a28f8744d582502bb1d"
 }
